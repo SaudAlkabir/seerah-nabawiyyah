@@ -1,5 +1,5 @@
-const V='seerah-v2';
-const SHELL=['./','index.html','app.css?v=2','app.js?v=2','map.js?v=2','data.js?v=2','icon.svg','manifest.webmanifest','og-image.jpg'];
+const V='seerah-v3';
+const SHELL=['./','index.html','app.css?v=3','app.js?v=3','map.js?v=3','data.js?v=3','icon.svg','manifest.webmanifest','og-image.jpg'];
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(V).then(c=>c.addAll(SHELL)).catch(()=>{}))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==V).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
 self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET')return;
