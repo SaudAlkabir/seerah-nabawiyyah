@@ -115,3 +115,9 @@ mark{background:#ffe08a;color:#000;border-radius:3px}
 @media (min-width:760px){.retbar{bottom:16px;max-width:520px;margin:0 auto}}
 body{padding-bottom:120px}
 @media (min-width:760px){body{padding-bottom:70px}}
+
+.stbar{position:sticky;top:var(--hh,50px);z-index:19;display:grid;grid-template-columns:1fr auto 1fr;gap:.4rem;align-items:center;margin:-.2rem -.2rem .6rem;padding:.4rem .2rem;background:var(--bg,#fff);border-bottom:1px solid var(--line)}
+.stbar a,.stbar span{font-size:.88rem;padding:.4rem .6rem;border-radius:12px;text-decoration:none;text-align:center;font-weight:700}
+.stbar .sb-prev{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.stbar .sb-home{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.stbar .sb-next{background:var(--pri);color:#fff}

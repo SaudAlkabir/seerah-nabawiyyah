@@ -38,7 +38,8 @@ function story(eid){setNav('story');title('المحطات');
 function station(id){var s=byS[id];if(!s)return notFound();setNav('story');title(s.title);
  try{localStorage.setItem('last',id)}catch(e){}
  var e=byE[s.era],prev=ST[s.i-1],next=ST[s.i+1],reg=M.region(s.place),rn=M.R[reg]?M.R[reg].n:'';
- var h='<div class="crumbs"><a href="#/story">المحطات</a> › <a href="#/story/'+e.id+'">'+esc(e.title)+'</a></div>';
+ var h='<div class="stbar">'+(prev?'<a class="sb-prev" href="#/s/'+prev.id+'">→ السابقة</a>':'<span></span>')+'<a class="sb-home" href="#/">🏠 الرئيسية</a>'+(next?'<a class="sb-next" href="#/s/'+next.id+'">التالية ←</a>':'<a class="sb-next" href="#/people">الصحابة ←</a>')+'</div>';
+ h+='<div class="crumbs"><a href="#/story">المحطات</a> › <a href="#/story/'+e.id+'">'+esc(e.title)+'</a></div>';
  h+='<div class="progress" aria-label="التقدم"><i style="width:'+((s.i+1)/ST.length*100)+'%"></i></div>';
  h+='<div style="display:flex;gap:.7rem;align-items:center"><span class="st-icon">'+s.icon+'</span><div><div class="tnum">المحطة '+ar(s.i+1)+' من '+ar(ST.length)+'</div><h1 style="margin:0">'+esc(s.title)+'</h1></div></div>';
  h+='<div class="chips"><span class="chip">🗓️ '+esc(s.date)+'</span>'+(rn?'<a class="chip" href="#/map/'+reg+'">📍 '+esc(rn)+'</a>':'')+'</div>';
