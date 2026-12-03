@@ -9,6 +9,7 @@ var AD='٠١٢٣٤٥٦٧٨٩';function ar(n){return String(n).replace(/\d/g,func
 function esc(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function norm(t){return String(t||'').replace(/[\u064B-\u0652\u0670\u0640]/g,'').replace(/[إأآٱ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').toLowerCase()}
 function pname(p){return p.name+(p.ra?' <small style="color:var(--muted);font-weight:400">('+p.ra+')</small>':'')}
+function inCat(p,c){return p.cat===c||(p.also||[]).indexOf(c)>=0}
 function pcard(p){return '<a class="pcard" href="#/p/'+p.id+'"><span class="av">'+p.icon+'</span><b>'+esc(p.name)+'</b><small>'+esc(p.title)+'</small></a>'}
 function hadithBox(id){var h=D.hadith[id];if(!h)return'';
  return '<div class="hadith"><div class="lbl">📜 '+esc(h.label||'حديث')+'</div><div class="matn">«'+esc(h.text)+'»</div><div class="meta"><span class="grade">'+esc(h.grade)+'</span>الراوي: '+esc(h.narrator)+(h.muhaddith?' · المحدث: '+esc(h.muhaddith):'')+' · المصدر: '+esc(h.source)+(h.num?' ('+esc(ar(h.num))+')':'')+' · <a href="'+esc(h.url)+'" target="_blank" rel="noopener">التحقق في الدرر السنية ↗</a></div></div>'}
@@ -23,7 +24,7 @@ function home(){setNav('home');title();
  var last=null;try{last=localStorage.getItem('last')}catch(e){}
  var h='<section class="hero"><div class="moon">🌙</div><h1>السيرة النبوية</h1><p>حكاية النبي محمد ﷺ من مولده إلى وفاته، في '+ar(ST.length)+' محطة مرتبة، لكل محطة قصة وشخصيات وأحاديث محققة.</p>'+
  '<a class="btn" href="#/s/'+ST[0].id+'">▶ ابدأ القصة</a> '+(last&&byS[last]?'<a class="btn ghost" href="#/s/'+last+'">↩ أكمل من: '+esc(byS[last].title)+'</a>':'<a class="btn ghost" href="#/map">🗺️ الخريطة</a>')+'</section>';
- h+='<div class="quick"><a href="#/story"><span>📖</span>المحطات<small>القصة كاملة بالترتيب</small></a><a href="#/map"><span>🗺️</span>الخريطة<small>اضغط على المكان</small></a><a href="#/people/ten"><span>🌟</span>العشرة المبشرون<small>سِيَرهم وفضائلهم</small></a><a href="#/people/bayt"><span>🌹</span>آل البيت<small>الحسن والحسين وغيرهم</small></a></div>';
+ h+='<div class="quick"><a href="#/story"><span>📖</span>المحطات<small>القصة كاملة بالترتيب</small></a><a href="#/map"><span>🗺️</span>الخريطة<small>اضغط على المكان</small></a><a href="#/people/ten"><span>🌟</span>العشرة المبشرون<small>سِيَرهم وفضائلهم</small></a><a href="#/family"><span>🏡</span>أسرة النبي ﷺ<small>زوجاته وأولاده وأحفاده</small></a></div>';
  D.eras.forEach(function(e){var l=ST.filter(function(s){return s.era===e.id});
   h+='<section class="era"><h2><span class="era-num">'+ar(e.n)+'</span>'+esc(e.title)+'</h2><p class="sub">'+esc(e.sub)+' · '+ar(l.length)+' محطات</p>'+tl(l.slice(0,3))+(l.length>3?'<p><a href="#/story/'+e.id+'">عرض كل محطات هذه المرحلة ('+ar(l.length)+') ←</a></p>':'')+'</section>'});
  app.innerHTML=h}
@@ -49,17 +50,24 @@ function station(id){var s=byS[id];if(!s)return notFound();setNav('story');title
  if(s.note)h+='<section class="sec"><div class="note">💡 <b>تنبيه علمي:</b> '+esc(s.note)+'</div></section>';
  h+='<section class="sec"><h2>🌱 دروس وعبر</h2><ul class="lessons">'+s.lessons.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul></section>';
  h+='<div class="pager">'+(next?'<a class="next" href="#/s/'+next.id+'"><small>المحطة التالية ←</small><b>'+esc(next.title)+'</b></a>':'<a class="next" href="#/people"><small>انتهت القصة ←</small><b>تعرّف على الصحابة</b></a>')+(prev?'<a class="prev" href="#/s/'+prev.id+'"><small>→ المحطة السابقة</small><b>'+esc(prev.title)+'</b></a>':'<a class="prev" href="#/"><small>→</small><b>الرئيسية</b></a>')+'</div>';
- app.innerHTML=h;swipe(next&&('#/s/'+next.id),prev&&('#/s/'+prev.id))}
+ app.innerHTML=h;swipe(next&&('#/s/'+next.id),prev&&('#/s/'+prev.id));
+ [].forEach.call(app.querySelectorAll('a.pcard,a.chip,.crumbs a'),function(x){x.addEventListener('click',function(){try{sessionStorage.setItem('ret',JSON.stringify({id:id,y:window.scrollY}))}catch(e){}})})}
 
 function people(cat){setNav('people');title('الشخصيات');
  var h='<h1>👥 الشخصيات والصحابة</h1><div class="tabs"><a href="#/people" class="'+(!cat?'on':'')+'">الكل</a>'+D.cats.map(function(c){return '<a href="#/people/'+c.id+'" class="'+(cat===c.id?'on':'')+'">'+esc(c.title)+'</a>'}).join('')+'</div>';
- D.cats.forEach(function(c){if(cat&&cat!==c.id)return;var l=PE.filter(function(p){return p.cat===c.id});
+ D.cats.forEach(function(c){if(cat&&cat!==c.id)return;var l=PE.filter(function(p){return inCat(p,c.id)});
   h+='<section class="sec"><h2>'+esc(c.title)+' <small style="color:var(--muted);font-weight:400">('+ar(l.length)+')</small></h2>';
   if(c.id==='ten')h+=hadithBox('h-saeed');
   if(c.id==='bayt')h+=hadithBox('h-hasanayn');
   h+='<div class="people-row">'+l.map(pcard).join('')+'</div></section>'});
  app.innerHTML=h}
 
+function family(){setNav('people');title('أسرة النبي ﷺ وأهل بيته');
+ var h='<h1>🏡 أسرة النبي ﷺ وأهل بيته</h1><p style="color:var(--muted)">زوجاته وأولاده وأحفاده وأعمامه وعماته ومواليه. اضغط على أي اسم لقراءة سيرته.</p><div class="tabs">'+D.family.map(function(id){var c=D.cats.filter(function(x){return x.id===id})[0];return '<a href="#/fam-'+id+'" data-jump="'+id+'">'+esc(c.title)+'</a>'}).join('')+'</div>';
+ D.family.forEach(function(id){var c=D.cats.filter(function(x){return x.id===id})[0];var l=PE.filter(function(p){return inCat(p,id)});
+  h+='<section class="sec" id="fam-'+id+'"><h2>'+esc(c.title)+' <small style="color:var(--muted);font-weight:400">('+ar(l.length)+')</small></h2>'+(id==='imaa'?'<p class="note" style="margin:.3rem 0 .6rem">الإماء غير الزوجات؛ والمشهور أن مارية رضي الله عنها ليست من أمهات المؤمنين، وفيه خلاف.</p>':'')+'<div class="people-row">'+l.map(pcard).join('')+'</div></section>'});
+ app.innerHTML=h;
+ [].forEach.call(app.querySelectorAll('[data-jump]'),function(x){x.addEventListener('click',function(e){e.preventDefault();var t=document.getElementById('fam-'+x.dataset.jump);t&&t.scrollIntoView({behavior:'smooth'})})})}
 function person(id){var p=byP[id];if(!p)return notFound();setNav('people');title(p.name);
  var c=D.cats.filter(function(x){return x.id===p.cat})[0];
  var h='<div class="crumbs"><a href="#/people">الشخصيات</a> › <a href="#/people/'+p.cat+'">'+esc(c.title)+'</a></div>';
@@ -109,9 +117,17 @@ app.addEventListener('touchend',function(e){if(sx==null)return;var dx=e.changedT
  if(Math.abs(dx)>70&&Math.abs(dx)>Math.abs(dy)*1.8){if(dx>0&&goN)location.hash=goN;else if(dx<0&&goP)location.hash=goP}},{passive:true});
 document.addEventListener('keydown',function(e){if(e.target.tagName==='INPUT')return;if(e.key==='ArrowRight'&&goN)location.hash=goN;if(e.key==='ArrowLeft'&&goP)location.hash=goP});
 
+function retBar(){var b=document.getElementById('retBar');if(b)b.remove();var r=null;try{r=JSON.parse(sessionStorage.getItem('ret')||'null')}catch(e){}
+ if(!r||!byS[r.id])return;var cur=location.hash;if(cur==='#/s/'+r.id){try{sessionStorage.removeItem('ret')}catch(e){};return}
+ b=document.createElement('a');b.id='retBar';b.className='retbar';b.href='#/s/'+r.id;b.innerHTML='↩ العودة إلى القصة: <b>'+esc(byS[r.id].title)+'</b>';
+ b.addEventListener('click',function(){restoreY=r.y});document.body.appendChild(b)}
+var restoreY=null,stack=[],ys={};
 function route(){var h=location.hash.replace(/^#\/?/,'').split('/');goN=goP=null;closeMenu();
- switch(h[0]){case'':home();break;case's':station(h[1]);break;case'story':story(h[1]);break;case'p':person(h[1]);break;case'people':people(h[1]);break;case'map':map(h[1]);break;case'search':search(decodeURIComponent(h[1]||''));break;case'about':about();break;default:notFound()}
- if(h[0]!=='map'||!h[1])window.scrollTo(0,0)}
+ switch(h[0]){case'':home();break;case's':station(h[1]);break;case'story':story(h[1]);break;case'p':person(h[1]);break;case'people':people(h[1]);break;case'family':family();break;case'map':map(h[1]);break;case'search':search(decodeURIComponent(h[1]||''));break;case'about':about();break;default:notFound()}
+ var key=location.hash||'#/';if(stack.length>1&&stack[stack.length-2]===key){stack.pop();if(restoreY==null&&ys[key]!=null)restoreY=ys[key]}else stack.push(key);
+ if(restoreY!=null){var y=restoreY;restoreY=null;setTimeout(function(){window.scrollTo(0,y)},30)}else if(h[0]!=='map'||!h[1])window.scrollTo(0,0);
+ retBar()}
+window.addEventListener('scroll',function(){ys[location.hash||'#/']=window.scrollY},{passive:true});
 window.addEventListener('hashchange',route);
 
 var menuBtn=document.getElementById('menuBtn'),drawer=document.getElementById('drawer');
