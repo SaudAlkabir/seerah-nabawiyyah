@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>السيرة النبوية — حكاية خطوة بخطوة</title>
+<meta name="description" content="السيرة النبوية بأسلوب قصصي: محطات مرتبة، شخصيات، خريطة كرتونية، العشرة المبشرون وآل البيت، مع أحاديث محققة من الدرر السنية.">
+<meta name="theme-color" content="#0f5d4e">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css?v=1">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;var f=localStorage.getItem('fs');if(f)document.documentElement.style.setProperty('--fs',f+'px')}catch(e){}</script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/"><span class="logo">🌙</span><span>السيرة النبوية</span></a>
+  <div class="top-actions">
+    <a class="icon-btn" href="#/search" aria-label="بحث">🔍</a>
+    <button class="icon-btn" id="themeBtn" aria-label="الوضع الليلي">🌓</button>
+    <button class="icon-btn" id="menuBtn" aria-label="القائمة" aria-expanded="false">☰</button>
+  </div>
+</header>
+<nav class="drawer" id="drawer" hidden>
+  <a href="#/">🏠 الرئيسية</a>
+  <a href="#/story">📖 القصة كاملة (المحطات)</a>
+  <a href="#/map">🗺️ الخريطة</a>
+  <a href="#/people">👥 الشخصيات والصحابة</a>
+  <a href="#/people/ten">🌟 العشرة المبشرون بالجنة</a>
+  <a href="#/people/bayt">🌹 آل البيت والحسن والحسين</a>
+  <a href="#/search">🔍 بحث</a>
+  <a href="#/about">ℹ️ عن الموقع والمصادر</a>
+  <div class="fs-row">حجم الخط: <button data-fs="-1">أ-</button><button data-fs="1">أ+</button></div>
+</nav>
+<main id="app" tabindex="-1"><div class="loading">جاري التحميل…</div></main>
+<nav class="bottom-nav">
+  <a href="#/" data-r="home"><span>🏠</span>الرئيسية</a>
+  <a href="#/story" data-r="story"><span>📖</span>القصة</a>
+  <a href="#/map" data-r="map"><span>🗺️</span>الخريطة</a>
+  <a href="#/people" data-r="people"><span>👥</span>الصحابة</a>
+</nav>
+<footer class="foot">جهد فردي، يُراجَع ما فيه على أهل العلم · <a href="#/about">المصادر ومنهج التحقق</a></footer>
+<script src="data.js?v=1"></script>
+<script src="map.js?v=1"></script>
+<script src="app.js?v=1"></script>
+</body>
+</html>

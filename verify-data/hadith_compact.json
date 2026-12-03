@@ -1,0 +1,386 @@
+{
+"h-monday": {
+"grade": "[صحيح]",
+"narrator": "أبو قتادة الحارث بن ربعي",
+"muhaddith": "مسلم",
+"source": "صحيح مسلم",
+"num": "1162",
+"url": "https://dorar.net/hadith/search?q=%D8%B0%D8%A7%D9%83%20%D9%8A%D9%88%D9%85%20%D9%88%D9%84%D8%AF%D8%AA%20%D9%81%D9%8A%D9%87%20%D9%88%D9%8A%D9%88%D9%85%20%D8%A8%D8%B9%D8%AB%D8%AA"
+},
+"h-sharh-sadr": {
+"grade": "[صحيح]",
+"narrator": "أنس بن مالك",
+"muhaddith": "مسلم",
+"source": "صحيح مسلم",
+"num": "162",
+"url": "https://dorar.net/hadith/search?q=%D8%A3%D8%AA%D8%A7%D9%87%20%D8%AC%D8%A8%D8%B1%D9%8A%D9%84%20%D9%88%D9%87%D9%88%20%D9%8A%D9%84%D8%B9%D8%A8%20%D9%85%D8%B9%20%D8%A7%D9%84%D8%BA%D9%84%D9%85%D8%A7%D9%86%20%D9%81%D8%A3%D8%AE%D8%B0%D9%87%20%D9%81%D8%B5%D8%B1%D8%B9%D9%87%20%D9%81%D8%B4%D9%82%20%D8%B9%D9%86%20%D9%82%D9%84%D8%A8%D9%87"
+},
+"h-ghanam": {
+"grade": "[صحيح]",
+"narrator": "أبو هريرة",
+"muhaddith": "البخاري",
+"source": "صحيح البخاري",
+"num": "2262",
+"url": "https://dorar.net/hadith/search?q=%D9%85%D8%A7%20%D8%A8%D8%B9%D8%AB%20%D8%A7%D9%84%D9%84%D9%87%20%D9%86%D8%A8%D9%8A%D8%A7%20%D8%A5%D9%84%D8%A7%20%D8%B1%D8%B9%D9%89%20%D8%A7%D9%84%D8%BA%D9%86%D9%85"
+},
+"h-wahy": {
+"grade": "[صحيح]",
+"narrator": "عائشة أم المؤمنين",
+"muhaddith": "البخاري",
+"source": "صحيح البخاري",
+"num": "3",
+"url": "https://dorar.net/hadith/search?q=%D8%A3%D9%88%D9%84%20%D9%85%D8%A7%20%D8%A8%D8%AF%D8%A6%20%D8%A8%D9%87%20%D8%B1%D8%B3%D9%88%D9%84%20%D8%A7%D9%84%D9%84%D9%87%20%D9%85%D9%86%20%D8%A7%D9%84%D9%88%D8%AD%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A4%D9%8A%D8%A7%20%D8%A7%D9%84%D8%B5%D8%A7%D9%84%D8%AD%D8%A9"
+},
+"h-safa": {
+"grade": "[صحيح]",
+"narrator": "عبدالله بن عباس",
+"muhaddith": "البخاري",
+"source": "صحيح البخاري",
+"num": "4770",
+"url": "https://dorar.net/hadith/search?q=%D8%A3%D8%B1%D8%A3%D9%8A%D8%AA%D9%83%D9%85%20%D9%84%D9%88%20%D8%A3%D8%AE%D8%A8%D8%B1%D8%AA%D9%83%D9%85%20%D8%A3%D9%86%20%D8%AE%D9%8A%D9%84%D8%A7%20%D8%A8%D8%A7%D9%84%D9%88%D8%A7%D8%AF%D9%8A"
+},
+"h-taif": {
+"grade": "[صحيح]",
+"narrator": "عائشة أم المؤمنين",
+"muhaddith": "البخاري",
+"source": "صحيح البخاري",
+"num": "3231",
+"url": "https://dorar.net/hadith/search?q=%D8%A8%D9%84%20%D8%A3%D8%B1%D8%AC%D9%88%20%D8%A3%D9%86%20%D9%8A%D8%AE%D8%B1%D8%AC%20%D8%A7%D9%84%D9%84%D9%87%20%D9%85%D9%86%20%D8%A3%D8%B5%D9%84%D8%A7%D8%A8%D9%87%D9%85%20%D9%85%D9%86%20%D9%8A%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D9%84%D9%87%20%D9%88%D8%AD%D8%AF%D9%87"
+},
+"h-cave": {
+"grade": "[صحيح]",
+"narrator": "أبو بكر الصديق",
+"muhaddith": "البخاري",
+"source": "صحيح البخاري",
+"num": "3653",
+"url": "https://dorar.net/hadith/search?q=%D9%85%D8%A7%20%D8%B8%D9%86%D9%83%20%D9%8A%D8%A7%20%D8%A3%D8%A8%D8%A7%20%D8%A8%D9%83%D8%B1%20%D8%A8%D8%A7%D8%AB%D9%86%D9%8A%D9%86%20%D8%A7%D9%84%D9%84%D9%87%20%D8%AB%D8%A7%D9%84%D8%AB%D9%87%D9%85%D8%A7"
+},
+"h-aqabah": {
+"grade": "[صحيح]",
+"narrator": "عبادة بن الصامت",
+"muhaddith": "البخاري",
+"source": "صحيح البخاري",
+"num": "6784",
+"url": "https://dorar.net/hadith/search?q=%D8%A8%D8%A7%D9%8A%D8%B9%D9%88%D9%86%D9%8A%20%D8%B9%D9%84%D9%89%20%D8%A3%D9%86%20%D9%84%D8%A7%20%D8%AA%D8%B4%D8%B1%D9%83%D9%88%D8%A7%20%D8%A8%D8%A7%D9%84%D9%84%D9%87%20%D8%B4%D9%8A%D8%A6%D8%A7%20%D9%88%D9%84%D8%A7%20%D8%AA%D8%B3%D8%B1%D9%82%D9%88%D8%A7%20%D9%88%D9%84%D8%A7%20%D8%AA%D8%B2%D9%86%D9%88%D8%A7"
+},
+"h-muakhat": {
+"grade": "[صحيح]",
+"narrator": "أنس بن مالك",
+"muhaddith": "البخاري",
+"source": "صحيح البخاري",
+"num": "3781",
+"url": "https://dorar.net/hadith/search?q=%D8%A2%D8%AE%D9%89%20%D8%B1%D8%B3%D9%88%D9%84%20%D8%A7%D9%84%D9%84%D9%87%20%D8%A8%D9%8A%D9%86%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%20%D8%A8%D9%86%20%D8%B9%D9%88%D9%81%20%D9%88%D8%B3%D8%B9%D8%AF%20%D8%A8%D9%86%20%D8%A7%D9%84%D8%B1%D8%A8%D9%8A%D8%B9"
+},
+"h-khandaq": {
+"grade": "[صحيح]",
+"narrator": "سهل بن سعد الساعدي",
+"muhaddith": "مسلم",
+"source": "صحيح مسلم",
+"num": "1804",
+"url": "https://dorar.net/hadith/search?q=%D8%A7%D9%84%D9%84%D9%87%D9%85%20%D9%84%D8%A7%20%D8%B9%D9%8A%D8%B4%20%D8%A5%D9%84%D8%A7%20%D8%B9%D9%8A%D8%B4%20%D8%A7%D9%84%D8%A2%D8%AE%D8%B1%D8%A9%20%D9%81%D8%A7%D8%BA%D9%81%D8%B1%20%D9%84%D9%84%D8%A3%D9%86%D8%B5%D8%A7%D8%B1%20%D9%88%D8%A7%D9%84%D9%85%D9%87%D8%A7%D8%AC%D8%B1%D8%A9"
+},
+"h-uhud": {
+"grade": "[صحيح]",
+"narrator": "أبو حميد الساعدي",
+"muhaddith": "البخاري",
+"source": "صحيح البخاري",
+"num": "4422",
+"url": "https://dorar.net/hadith/search?q=%D8%A3%D8%AD%D8%AF%20%D8%AC%D8%A8%D9%84%20%D9%8A%D8%AD%D8%A8%D9%86%D8%A7%20%D9%88%D9%86%D8%AD%D8%A8%D9%87"
+},
+"h-badr": {
+"grade": "[صحيح]",
+"narrator": "عمر بن الخطاب",
+"muhaddith": "مسلم",
+"source": "صحيح مسلم",
+"num": "1763",
+"url": "https://dorar.net/hadith/search?q=%D8%A7%D9%84%D9%84%D9%87%D9%85%20%D8%A3%D9%86%D8%AC%D8%B2%20%D9%84%D9%8A%20%D9%85%D8%A7%20%D9%88%D8%B9%D8%AF%D8%AA%D9%86%D9%8A"
+},
+"h-qurayza": {
+"grade": "[صحيح]",
+"narrator": "عبدالله بن عمر",
+"muhaddith": "البخاري",
+"source": "صحيح البخاري",
+"num": "4119",
+"url": "https://dorar.net/hadith/search?q=%D9%84%D8%A7%20%D9%8A%D8%B5%D9%84%D9%8A%D9%86%20%D8%A3%D8%AD%D8%AF%20%D8%A7%D9%84%D8%B9%D8%B5%D8%B1%20%D8%A5%D9%84%D8%A7%20%D9%81%D9%8A%20%D8%A8%D9%86%D9%8A%20%D9%82%D8%B1%D9%8A%D8%B8%D8%A9"
+},
+"h-khaybar": {
+"grade": "[صحيح]",
+"narrator": "سلمة بن الأكوع",
+"muhaddith": "البخاري",
+"source": "صحيح البخاري",
+"num": "3702",
+"url": "https://dorar.net/hadith/search?q=%D9%84%D8%A3%D8%B9%D8%B7%D9%8A%D9%86%20%D8%A7%D9%84%D8%B1%D8%A7%D9%8A%D8%A9%20%D8%BA%D8%AF%D8%A7%20%D8%B1%D8%AC%D9%84%D8%A7%20%D9%8A%D8%AD%D8%A8%20%D8%A7%D9%84%D9%84%D9%87%20%D9%88%D8%B1%D8%B3%D9%88%D9%84%D9%87"
+},
+"h-heraclius": {
+"grade": "[صحيح]",
+"narrator": "أبو سفيان بن حرب",
+"muhaddith": "البخاري",
+"source": "صحيح البخاري",
+"num": "6260",
+"url": "https://dorar.net/hadith/search?q=%D9%85%D9%86%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D9%84%D9%87%20%D9%88%D8%B1%D8%B3%D9%88%D9%84%D9%87%20%D8%A5%D9%84%D9%89%20%D9%87%D8%B1%D9%82%D9%84%20%D8%B9%D8%B8%D9%8A%D9%85%20%D8%A7%D9%84%D8%B1%D9%88%D9%85"
+},
+"h-shajarah": {
+"grade": "[صحيح]",
+"narrator": "أم مبشر الأنصارية",
+"muhaddith": "مسلم",
+"source": "صحيح مسلم",
+"num": "2496",
+"url": "https://dorar.net/hadith/search?q=%D9%84%D8%A7%20%D9%8A%D8%AF%D8%AE%D9%84%20%D8%A7%D9%84%D9%86%D8%A7%D8%B1%20%D8%A5%D9%86%20%D8%B4%D8%A7%D8%A1%20%D8%A7%D9%84%D9%84%D9%87%20%D9%85%D9%86%20%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B4%D8%AC%D8%B1%D8%A9%20%D8%A3%D8%AD%D8%AF"
+},
+"h-mutah": {
+"grade": "[صحيح]",
+"narrator": "أنس بن مالك",
+"muhaddith": "البخاري",
+"source": "صحيح البخاري",
+"num": "1246",
+"url": "https://dorar.net/hadith/search?q=%D8%A3%D8%AE%D8%B0%20%D8%A7%D9%84%D8%B1%D8%A7%D9%8A%D8%A9%20%D8%B2%D9%8A%D8%AF%20%D9%81%D8%A3%D8%B5%D9%8A%D8%A8%20%D8%AB%D9%85%20%D8%A3%D8%AE%D8%B0%D9%87%D8%A7%20%D8%AC%D8%B9%D9%81%D8%B1%20%D9%81%D8%A3%D8%B5%D9%8A%D8%A8"
+},
+"h-harun": {
+"grade": "[صحيح]",
+"narrator": "سعد بن أبي وقاص",
+"muhaddith": "البخاري",
+"source": "صحيح البخاري",
+"num": "3706",
+"url": "https://dorar.net/hadith/search?q=%D8%A3%D9%85%D8%A7%20%D8%AA%D8%B1%D8%B6%D9%89%20%D8%A3%D9%86%20%D8%AA%D9%83%D9%88%D9%86%20%D9%85%D9%86%D9%8A%20%D8%A8%D9%85%D9%86%D8%B2%D9%84%D8%A9%20%D9%87%D8%A7%D8%B1%D9%88%D9%86%20%D9%85%D9%86%20%D9%85%D9%88%D8%B3%D9%89"
+},
+"h-hunayn": {
+"grade": "[صحيح]",
+"narrator": "البراء بن عازب",
+"muhaddith": "البخاري",
+"source": "صحيح البخاري",
+"num": "4316",
+"url": "https://dorar.net/hadith/search?q=%D8%A3%D9%86%D8%A7%20%D8%A7%D9%84%D9%86%D8%A8%D9%8A%20%D9%84%D8%A7%20%D9%83%D8%B0%D8%A8%20%D8%A3%D9%86%D8%A7%20%D8%A7%D8%A8%D9%86%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D9%85%D8%B7%D9%84%D8%A8"
+},
+"h-fath": {
+"grade": "[صحيح]",
+"narrator": "عبدالله بن مسعود",
+"muhaddith": "البخاري",
+"source": "صحيح البخاري",
+"num": "4720",
+"url": "https://dorar.net/hadith/search?q=%D8%AC%D8%A7%D8%A1%20%D8%A7%D9%84%D8%AD%D9%82%20%D9%88%D8%B2%D9%87%D9%82%20%D8%A7%D9%84%D8%A8%D8%A7%D8%B7%D9%84%20%D8%AF%D8%AE%D9%84%20%D8%A7%D9%84%D9%86%D8%A8%D9%8A%20%D9%85%D9%83%D8%A9%20%D9%88%D8%AD%D9%88%D9%84%20%D8%A7%D9%84%D8%A8%D9%8A%D8%AA"
+},
+"h-wada": {
+"grade": "[صحيح]",
+"narrator": "أبو بكرة نفيع بن الحارث",
+"muhaddith": "البخاري",
+"source": "صحيح البخاري",
+"num": "105",
+"url": "https://dorar.net/hadith/search?q=%D8%A5%D9%86%20%D8%AF%D9%85%D8%A7%D8%A1%D9%83%D9%85%20%D9%88%D8%A3%D9%85%D9%88%D8%A7%D9%84%D9%83%D9%85%20%D8%AD%D8%B1%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D9%83%D8%AD%D8%B1%D9%85%D8%A9%20%D9%8A%D9%88%D9%85%D9%83%D9%85%20%D9%87%D8%B0%D8%A7%20%D9%81%D9%8A%20%D8%B4%D9%87%D8%B1%D9%83%D9%85%20%D9%87%D8%B0%D8%A7"
+},
+"h-akmaltu": {
+"grade": "[صحيح]",
+"narrator": "عمر بن الخطاب",
+"muhaddith": "البخاري",
+"source": "صحيح البخاري",
+"num": "45",
+"url": "https://dorar.net/hadith/search?q=%D8%A7%D9%84%D9%8A%D9%88%D9%85%20%D8%A3%D9%83%D9%85%D9%84%D8%AA%20%D9%84%D9%83%D9%85%20%D8%AF%D9%8A%D9%86%D9%83%D9%85%20%D9%82%D8%AF%20%D8%B9%D8%B1%D9%81%D9%86%D8%A7%20%D8%B0%D9%84%D9%83%20%D8%A7%D9%84%D9%8A%D9%88%D9%85%20%D9%88%D8%A7%D9%84%D9%85%D9%83%D8%A7%D9%86"
+},
+"h-mawla": {
+"grade": "صحيح",
+"narrator": "-",
+"muhaddith": "النووي",
+"source": "المنثورات للنووي",
+"num": "289",
+"url": "https://dorar.net/hadith/search?q=%D9%85%D9%86%20%D9%83%D9%86%D8%AA%20%D9%85%D9%88%D9%84%D8%A7%D9%87%20%D9%81%D8%B9%D9%84%D9%8A%20%D9%85%D9%88%D9%84%D8%A7%D9%87"
+},
+"h-ghadir-muslim": {
+"grade": "[صحيح]",
+"narrator": "زيد بن أرقم",
+"muhaddith": "مسلم",
+"source": "صحيح مسلم",
+"num": "2408",
+"url": "https://dorar.net/hadith/search?q=%D8%A3%D8%B0%D9%83%D8%B1%D9%83%D9%85%20%D8%A7%D9%84%D9%84%D9%87%20%D9%81%D9%8A%20%D8%A3%D9%87%D9%84%20%D8%A8%D9%8A%D8%AA%D9%8A"
+},
+"h-rafiq": {
+"grade": "[صحيح]",
+"narrator": "عائشة أم المؤمنين",
+"muhaddith": "البخاري",
+"source": "صحيح البخاري",
+"num": "4463",
+"url": "https://dorar.net/hadith/search?q=%D8%A7%D9%84%D9%84%D9%87%D9%85%20%D8%A7%D9%84%D8%B1%D9%81%D9%8A%D9%82%20%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89"
+},
+"h-age63": {
+"grade": "[صحيح]",
+"narrator": "عبدالله بن عباس",
+"muhaddith": "البخاري",
+"source": "صحيح البخاري",
+"num": "3903",
+"url": "https://dorar.net/hadith/search?q=%D8%AA%D9%88%D9%81%D9%8A%20%D8%B1%D8%B3%D9%88%D9%84%20%D8%A7%D9%84%D9%84%D9%87%20%D9%88%D9%87%D9%88%20%D8%A7%D8%A8%D9%86%20%D8%AB%D9%84%D8%A7%D8%AB%20%D9%88%D8%B3%D8%AA%D9%8A%D9%86"
+},
+"h-ten": {
+"grade": "صحيح",
+"narrator": "سعيد بن زيد",
+"muhaddith": "السيوطي",
+"source": "الجامع الصغير",
+"num": "5416",
+"url": "https://dorar.net/hadith/search?q=%D8%A3%D8%A8%D9%88%20%D8%A8%D9%83%D8%B1%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AC%D9%86%D8%A9%20%D9%88%D8%B9%D9%85%D8%B1%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AC%D9%86%D8%A9%20%D9%88%D8%B9%D8%AB%D9%85%D8%A7%D9%86%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AC%D9%86%D8%A9%20%D9%88%D8%B9%D9%84%D9%8A%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AC%D9%86%D8%A9"
+},
+"h-hasanayn": {
+"grade": "حسن صحيح",
+"narrator": "أبو سعيد الخدري",
+"muhaddith": "الترمذي",
+"source": "سنن الترمذي",
+"num": "3768",
+"url": "https://dorar.net/hadith/search?q=%D8%A7%D9%84%D8%AD%D8%B3%D9%86%20%D9%88%D8%A7%D9%84%D8%AD%D8%B3%D9%8A%D9%86%20%D8%B3%D9%8A%D8%AF%D8%A7%20%D8%B4%D8%A8%D8%A7%D8%A8%20%D8%A3%D9%87%D9%84%20%D8%A7%D9%84%D8%AC%D9%86%D8%A9"
+},
+"h-hasan-sulh": {
+"grade": "[صحيح]",
+"narrator": "أبو بكرة نفيع بن الحارث",
+"muhaddith": "البخاري",
+"source": "صحيح البخاري",
+"num": "3629",
+"url": "https://dorar.net/hadith/search?q=%D8%A5%D9%86%20%D8%A7%D8%A8%D9%86%D9%8A%20%D9%87%D8%B0%D8%A7%20%D8%B3%D9%8A%D8%AF%20%D9%88%D9%84%D8%B9%D9%84%20%D8%A7%D9%84%D9%84%D9%87%20%D8%A3%D9%86%20%D9%8A%D8%B5%D9%84%D8%AD%20%D8%A8%D9%87%20%D8%A8%D9%8A%D9%86%20%D9%81%D8%A6%D8%AA%D9%8A%D9%86"
+},
+"h-khalil": {
+"grade": "[صحيح]",
+"narrator": "عبدالله بن مسعود",
+"muhaddith": "مسلم",
+"source": "صحيح مسلم",
+"num": "2383",
+"url": "https://dorar.net/hadith/search?q=%D9%84%D9%88%20%D9%83%D9%86%D8%AA%20%D9%85%D8%AA%D8%AE%D8%B0%D8%A7%20%D8%AE%D9%84%D9%8A%D9%84%D8%A7%20%D9%84%D8%A7%D8%AA%D8%AE%D8%B0%D8%AA%20%D8%A3%D8%A8%D8%A7%20%D8%A8%D9%83%D8%B1%20%D8%AE%D9%84%D9%8A%D9%84%D8%A7"
+},
+"h-umar": {
+"grade": "[صحيح]",
+"narrator": "سعد بن أبي وقاص",
+"muhaddith": "البخاري",
+"source": "صحيح البخاري",
+"num": "3294",
+"url": "https://dorar.net/hadith/search?q=%D9%85%D8%A7%20%D9%84%D9%82%D9%8A%D9%83%20%D8%A7%D9%84%D8%B4%D9%8A%D8%B7%D8%A7%D9%86%20%D8%B3%D8%A7%D9%84%D9%83%D8%A7%20%D9%81%D8%AC%D8%A7%20%D9%82%D8%B7%20%D8%A5%D9%84%D8%A7%20%D8%B3%D9%84%D9%83%20%D9%81%D8%AC%D8%A7%20%D8%BA%D9%8A%D8%B1%20%D9%81%D8%AC%D9%83"
+},
+"h-uthman": {
+"grade": "[صحيح]",
+"narrator": "عائشة أم المؤمنين",
+"muhaddith": "مسلم",
+"source": "صحيح مسلم",
+"num": "2401",
+"url": "https://dorar.net/hadith/search?q=%D8%A3%D9%84%D8%A7%20%D8%A3%D8%B3%D8%AA%D8%AD%D9%8A%20%D9%85%D9%86%20%D8%B1%D8%AC%D9%84%20%D8%AA%D8%B3%D8%AA%D8%AD%D9%8A%20%D9%85%D9%86%D9%87%20%D8%A7%D9%84%D9%85%D9%84%D8%A7%D8%A6%D9%83%D8%A9"
+},
+"h-amin": {
+"grade": "[صحيح]",
+"narrator": "أنس بن مالك",
+"muhaddith": "البخاري",
+"source": "صحيح البخاري",
+"num": "3744",
+"url": "https://dorar.net/hadith/search?q=%D8%A5%D9%86%20%D9%84%D9%83%D9%84%20%D8%A3%D9%85%D8%A9%20%D8%A3%D9%85%D9%8A%D9%86%D8%A7%20%D9%88%D8%A5%D9%86%20%D8%A3%D9%85%D9%8A%D9%86%D9%86%D8%A7%20%D8%A3%D9%8A%D8%AA%D9%87%D8%A7%20%D8%A7%D9%84%D8%A3%D9%85%D8%A9%20%D8%A3%D8%A8%D9%88%20%D8%B9%D8%A8%D9%8A%D8%AF%D8%A9%20%D8%A8%D9%86%20%D8%A7%D9%84%D8%AC%D8%B1%D8%A7%D8%AD"
+},
+"h-hawari": {
+"grade": "[صحيح]",
+"narrator": "جابر بن عبدالله",
+"muhaddith": "البخاري",
+"source": "صحيح البخاري",
+"num": "3719",
+"url": "https://dorar.net/hadith/search?q=%D8%A5%D9%86%20%D9%84%D9%83%D9%84%20%D9%86%D8%A8%D9%8A%20%D8%AD%D9%88%D8%A7%D8%B1%D9%8A%D8%A7%20%D9%88%D8%A5%D9%86%20%D8%AD%D9%88%D8%A7%D8%B1%D9%8A%20%D8%A7%D9%84%D8%B2%D8%A8%D9%8A%D8%B1"
+},
+"h-saad": {
+"grade": "[صحيح]",
+"narrator": "سعد بن أبي وقاص",
+"muhaddith": "البخاري",
+"source": "صحيح البخاري",
+"num": "4055",
+"url": "https://dorar.net/hadith/search?q=%D8%A7%D8%B1%D9%85%20%D9%81%D8%AF%D8%A7%D9%83%20%D8%A3%D8%A8%D9%8A%20%D9%88%D8%A3%D9%85%D9%8A"
+},
+"h-talha": {
+"grade": "حسن",
+"narrator": "الزبير بن العوام",
+"muhaddith": "الألباني",
+"source": "السلسلة الصحيحة",
+"num": "945",
+"url": "https://dorar.net/hadith/search?q=%D8%A3%D9%88%D8%AC%D8%A8%20%D8%B7%D9%84%D8%AD%D8%A9"
+},
+"h-khadijah": {
+"grade": "[صحيح]",
+"narrator": "علي بن أبي طالب",
+"muhaddith": "البخاري",
+"source": "صحيح البخاري",
+"num": "3432",
+"url": "https://dorar.net/hadith/search?q=%D8%AE%D9%8A%D8%B1%20%D9%86%D8%B3%D8%A7%D8%A6%D9%87%D8%A7%20%D9%85%D8%B1%D9%8A%D9%85%20%D8%A7%D8%A8%D9%86%D8%A9%20%D8%B9%D9%85%D8%B1%D8%A7%D9%86%20%D9%88%D8%AE%D9%8A%D8%B1%20%D9%86%D8%B3%D8%A7%D8%A6%D9%87%D8%A7%20%D8%AE%D8%AF%D9%8A%D8%AC%D8%A9"
+},
+"h-bilal": {
+"grade": "[صحيح]",
+"narrator": "أبو هريرة",
+"muhaddith": "البخاري",
+"source": "صحيح البخاري",
+"num": "1149",
+"url": "https://dorar.net/hadith/search?q=%D8%B3%D9%85%D8%B9%D8%AA%20%D8%AF%D9%81%20%D9%86%D8%B9%D9%84%D9%8A%D9%83%20%D8%A8%D9%8A%D9%86%20%D9%8A%D8%AF%D9%8A%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AC%D9%86%D8%A9"
+},
+"h-hamzah": {
+"grade": "فيه علي بن الحزور وهو متروك",
+"narrator": "علي بن أبي طالب",
+"muhaddith": "الهيثمي",
+"source": "مجمع الزوائد",
+"num": "9/271",
+"url": "https://dorar.net/hadith/search?q=%D8%B3%D9%8A%D8%AF%20%D8%A7%D9%84%D8%B4%D9%87%D8%AF%D8%A7%D8%A1%20%D8%AD%D9%85%D8%B2%D8%A9%20%D8%A8%D9%86%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D9%85%D8%B7%D9%84%D8%A8"
+},
+"h-fatimah": {
+"grade": "[صحيح]",
+"narrator": "المسور بن مخرمة",
+"muhaddith": "البخاري",
+"source": "صحيح البخاري",
+"num": "3714",
+"url": "https://dorar.net/hadith/search?q=%D9%81%D8%A7%D8%B7%D9%85%D8%A9%20%D8%A8%D8%B6%D8%B9%D8%A9%20%D9%85%D9%86%D9%8A%20%D9%81%D9%85%D9%86%20%D8%A3%D8%BA%D8%B6%D8%A8%D9%87%D8%A7%20%D8%A3%D8%BA%D8%B6%D8%A8%D9%86%D9%8A"
+},
+"h-jafar": {
+"grade": "[صحيح]",
+"narrator": "البراء بن عازب",
+"muhaddith": "البخاري",
+"source": "صحيح البخاري",
+"num": "2699",
+"url": "https://dorar.net/hadith/search?q=%D8%A3%D8%B4%D8%A8%D9%87%D8%AA%20%D8%AE%D9%84%D9%82%D9%8A%20%D9%88%D8%AE%D9%84%D9%82%D9%8A"
+},
+"h-aishah": {
+"grade": "[صحيح]",
+"narrator": "أنس بن مالك",
+"muhaddith": "البخاري",
+"source": "صحيح البخاري",
+"num": "3770",
+"url": "https://dorar.net/hadith/search?q=%D9%81%D8%B6%D9%84%20%D8%B9%D8%A7%D8%A6%D8%B4%D8%A9%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D9%86%D8%B3%D8%A7%D8%A1%20%D9%83%D9%81%D8%B6%D9%84%20%D8%A7%D9%84%D8%AB%D8%B1%D9%8A%D8%AF%20%D8%B9%D9%84%D9%89%20%D8%B3%D8%A7%D8%A6%D8%B1%20%D8%A7%D9%84%D8%B7%D8%B9%D8%A7%D9%85"
+},
+"h-saad-muadh": {
+"grade": "[صحيح]",
+"narrator": "جابر",
+"muhaddith": "البخاري",
+"source": "صحيح البخاري",
+"num": "3803",
+"url": "https://dorar.net/hadith/search?q=%D8%A7%D9%87%D8%AA%D8%B2%20%D8%B9%D8%B1%D8%B4%20%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%20%D9%84%D9%85%D9%88%D8%AA%20%D8%B3%D8%B9%D8%AF%20%D8%A8%D9%86%20%D9%85%D8%B9%D8%A7%D8%B0"
+},
+"h-khalid": {
+"grade": "[فيه] أبو وحشي، عنده أحاديث مناكير لم يروها غيره، وهو مجهول في الرواية",
+"narrator": "أبو بكر الصديق",
+"muhaddith": "البزار",
+"source": "البحر الزخار",
+"num": "1/161",
+"url": "https://dorar.net/hadith/search?q=%D8%AE%D8%A7%D9%84%D8%AF%20%D8%B3%D9%8A%D9%81%20%D9%85%D9%86%20%D8%B3%D9%8A%D9%88%D9%81%20%D8%A7%D9%84%D9%84%D9%87"
+},
+"h-najashi": {
+"grade": "[صحيح]",
+"narrator": "أبو هريرة",
+"muhaddith": "البخاري",
+"source": "صحيح البخاري",
+"num": "1327",
+"url": "https://dorar.net/hadith/search?q=%D9%86%D8%B9%D9%89%20%D8%A7%D9%84%D9%86%D8%A8%D9%8A%20%D8%A7%D9%84%D9%86%D8%AC%D8%A7%D8%B4%D9%8A%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%8A%D9%88%D9%85%20%D8%A7%D9%84%D8%B0%D9%8A%20%D9%85%D8%A7%D8%AA%20%D9%81%D9%8A%D9%87"
+},
+"h-salman": {
+"grade": "[صحيح]",
+"narrator": "أبو هريرة",
+"muhaddith": "مسلم",
+"source": "صحيح مسلم",
+"num": "2546",
+"url": "https://dorar.net/hadith/search?q=%D9%84%D9%88%20%D9%83%D8%A7%D9%86%20%D8%A7%D9%84%D8%A5%D9%8A%D9%85%D8%A7%D9%86%20%D8%B9%D9%86%D8%AF%20%D8%A7%D9%84%D8%AB%D8%B1%D9%8A%D8%A7%20%D9%84%D9%86%D8%A7%D9%84%D9%87%20%D8%B1%D8%AC%D8%A7%D9%84%20%D8%A3%D9%88%20%D8%B1%D8%AC%D9%84%20%D9%85%D9%86%20%D9%87%D8%A4%D9%84%D8%A7%D8%A1"
+},
+"h-ammar": {
+"grade": "[صحيح]",
+"narrator": "أبو سعيد الخدري",
+"muhaddith": "البخاري",
+"source": "صحيح البخاري",
+"num": "2812",
+"url": "https://dorar.net/hadith/search?q=%D9%88%D9%8A%D8%AD%20%D8%B9%D9%85%D8%A7%D8%B1%20%D8%AA%D9%82%D8%AA%D9%84%D9%87%20%D8%A7%D9%84%D9%81%D8%A6%D8%A9%20%D8%A7%D9%84%D8%A8%D8%A7%D8%BA%D9%8A%D8%A9"
+},
+"h-saeed": {
+"grade": "صحيح",
+"narrator": "سعيد بن زيد",
+"muhaddith": "شعيب الأرناؤوط",
+"source": "تخريج سير أعلام النبلاء — وأخرجه أبو داود (4649) والترمذي (3748)",
+"num": "16/115",
+"url": "https://dorar.net/hadith/search?q=%D8%B9%D8%B4%D8%B1%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AC%D9%86%D8%A9%20%D8%B3%D8%B9%D9%8A%D8%AF%20%D8%A8%D9%86%20%D8%B2%D9%8A%D8%AF"
+}
+}
