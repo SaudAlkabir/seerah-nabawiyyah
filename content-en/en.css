@@ -4,3 +4,9 @@ html[dir=ltr] .arq{direction:rtl;unicode-bidi:isolate;font-family:Tajawal,system
 html[dir=ltr] .arq-b{display:block;margin:.45rem 0;padding:.15rem 0;line-height:1.9}
 html[dir=ltr] .pager .next{order:2;text-align:end}
 html[dir=ltr] .pager .prev{text-align:start}
+html[dir=ltr] .ar-tr{display:block;direction:ltr;unicode-bidi:isolate;font-family:Tajawal,system-ui,sans-serif;font-size:.92em;color:var(--muted);line-height:1.55;margin:.2rem 0 .15rem;font-weight:400}
+html[dir=ltr] .arq-b .ar-tr{margin-top:.35rem}
+html[dir=ltr] .hadith .ar-tr{margin:.35rem 0 .2rem;color:var(--ink);font-size:.95em}
+html[dir=ltr] .ar-tr a{color:var(--pri);font-weight:600}
+html[dir=ltr] .ar-tr .approx{font-size:.8em;letter-spacing:.01em}
+
