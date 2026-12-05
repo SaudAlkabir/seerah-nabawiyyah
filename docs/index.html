@@ -27,13 +27,14 @@
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app.css?v=4">
-<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;var f=localStorage.getItem('fs');if(f)document.documentElement.style.setProperty('--fs',f+'px')}catch(e){}</script>
+<link rel="stylesheet" href="app.css?v=5">
+<script>try{var q=/[?&]lang=(en|ar)/.exec(location.search);if(q)localStorage.setItem('lang',q[1]);if(localStorage.getItem('lang')==='en'){var r=document.documentElement;r.lang='en';r.dir='ltr'}}catch(e){}try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;var f=localStorage.getItem('fs');if(f)document.documentElement.style.setProperty('--fs',f+'px')}catch(e){}</script>
 </head>
 <body>
 <header class="top">
   <a class="brand" href="#/"><span class="logo">🌙</span><span>السيرة النبوية</span></a>
   <div class="top-actions">
+    <button class="lang-btn" id="langBtn" lang="en" aria-label="English">English</button>
     <a class="icon-btn" href="#/search" aria-label="بحث">🔍</a>
     <button class="icon-btn" id="themeBtn" aria-label="الوضع الليلي">🌓</button>
     <button class="icon-btn" id="menuBtn" aria-label="القائمة" aria-expanded="false">☰</button>
@@ -62,6 +63,6 @@
 <script src="data.js?v=2"></script>
 <script src="map.js?v=2"></script>
 <script>(function(){function f(){var t=document.querySelector(".top");if(t)document.documentElement.style.setProperty("--hh",(t.offsetHeight-1)+"px")}addEventListener("load",f);addEventListener("resize",f);f()})()</script>
-<script src="app.js?v=4"></script>
+<script src="app.js?v=5"></script>
 </body>
 </html>

@@ -1,0 +1,4 @@
+html[dir=ltr] body{line-height:1.7}
+html[dir=ltr] .matn,html[dir=ltr] .quran .ayat{direction:rtl}
+html[dir=ltr] .pager .next{order:2;text-align:end}
+html[dir=ltr] .pager .prev{text-align:start}

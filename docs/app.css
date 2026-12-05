@@ -121,3 +121,4 @@ body{padding-bottom:120px}
 .stbar .sb-prev{background:var(--card);color:var(--ink);border:1px solid var(--line)}
 .stbar .sb-home{background:var(--card);color:var(--ink);border:1px solid var(--line)}
 .stbar .sb-next{background:var(--pri);color:#fff}
+.lang-btn{background:rgba(255,255,255,.15);border:0;color:#fff;font-family:inherit;font-weight:700;font-size:.85rem;height:42px;padding:0 .8rem;border-radius:12px;cursor:pointer}
