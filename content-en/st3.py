@@ -1,6 +1,6 @@
 ST_EN.update({
 "taif":dict(title="The Journey to Ta’if",date="The tenth year of the mission",
-intro="The Prophet ﷺ went out to Ta’if on foot, accompanied by Zayd ibn Harithah, calling Thaqif to Islam and asking for their support. They rejected him in the worst way and set their fools on him to throw stones at him until his feet bled. On the way back the angel of the mountains came to him and offered, if he wished, to crush them between the two mountains. The Compassionate ﷺ answered that he hoped instead that Allah would bring forth from their descendants those who would worship Allah alone, associating nothing with Him.",
+intro="The Prophet ﷺ went out to Ta’if on foot, accompanied by Zayd ibn Harithah, calling Thaqif to Islam and asking for their support. They rejected him in the worst way and set their fools on him to throw stones at him until his feet bled. On the way back the angel of the mountains came to him and offered, if he wished, to crush them between the two mountains. The Compassionate ﷺ answered: «بل أرجو أن يخرج الله من أصلابهم من يعبد الله وحده لا يشرك به شيئًا».",
 events=["The call to Thaqif and their rejection.","The fools pelt him with stones.","The angel of the mountains; the Prophet’s ﷺ forgiveness and his hope for the guidance of their descendants."],
 lessons=["Mercy, even toward those who harmed you.","The caller never despairs of people’s guidance."],note=None),
 "isra":dict(title="The Night Journey and the Ascension",date="Before the Hijrah — the night of it is not established",

@@ -8,7 +8,7 @@ ST.forEach(function(s,i){s.i=i;byS[s.id]=s});PE.forEach(function(p){byP[p.id]=p;
 D.eras.forEach(function(e,i){e.n=i+1;byE[e.id]=e});
 ST.forEach(function(s){s.people.forEach(function(id){byP[id].st.push(s.id)})});
 var AD='٠١٢٣٤٥٦٧٨٩';function ari(n){return String(n).replace(/\d/g,function(d){return AD[d]})}function ar(n){return L==='en'?String(n):ari(n)}
-function esc(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function esc(t){var s=String(t==null?'':t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]});if(L==='en')s=s.replace(/«[^»]+»[.,]?|[\u0600-\u06FF](?:[\u0600-\u06FF\u064B-\u0652\u0670\u0640\s،؛؟,.…\-]|\.(?:\.\.)?)*[\u0600-\u06FF\u064B-\u0652؟»]/g,function(m){var punct='';var mm=m.match(/[.,]$/);if(m.charAt(0)==='«'&&mm){punct='';m=m.slice(0,-1)}var long=m.length>40||m.charAt(0)==='«';return (long?'<span class="arq arq-b" dir="rtl">':'<span class="arq" dir="rtl">')+m+'</span>'+punct});return s}
 function norm(t){return String(t||'').replace(/[\u064B-\u0652\u0670\u0640]/g,'').replace(/[إأآٱ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').toLowerCase()}
 function pname(p){return p.name+(p.ra?' <small style="color:var(--muted);font-weight:400">('+p.ra+')</small>':'')}
 function inCat(p,c){return p.cat===c||(p.also||[]).indexOf(c)>=0}
@@ -167,7 +167,7 @@ function statics(){if(!SN){SN=[];[].forEach.call(document.querySelectorAll('.top
 function apply(l){L=l;var r=document.documentElement;r.lang=l;r.dir=l==='en'?'ltr':'rtl';swapData(l==='en');statics();
  if(descM){if(!descM.dataset.o)descM.dataset.o=descM.content;descM.content=l==='en'?'The Prophetic Biography told as a story: ordered stations, people, a cartoon map, the Ten Given Glad Tidings and the Prophet’s family, with hadith verified on Dorar.net.':descM.dataset.o}
  if(langBtn){langBtn.textContent=l==='en'?'عربي':'English';langBtn.setAttribute('aria-label',l==='en'?'التبديل إلى العربية':'Switch to English')}}
-function loadEN(cb){if(EN)return cb(true);var sc=document.createElement('script');sc.src='en.js?v=1';sc.onload=function(){EN=window.SEERAH_EN;if(EN&&EN.css){var st=document.createElement('style');st.textContent=EN.css;document.head.appendChild(st)}cb(!!EN)};sc.onerror=function(){cb(false)};document.head.appendChild(sc)}
+function loadEN(cb){if(EN)return cb(true);var sc=document.createElement('script');sc.src='en.js?v=2';sc.onload=function(){EN=window.SEERAH_EN;if(EN&&EN.css){var st=document.createElement('style');st.textContent=EN.css;document.head.appendChild(st)}cb(!!EN)};sc.onerror=function(){cb(false)};document.head.appendChild(sc)}
 function setLang(l,first){
  if(l==='en'){loadEN(function(ok){if(!ok){apply('ar');try{localStorage.removeItem('lang')}catch(e){}if(!first)alert('English is not available offline yet. Connect once to load it.');if(first)boot();return}
   apply('en');try{localStorage.setItem('lang','en')}catch(e){}if(first)boot();else{KEEP=true;route()}})}
