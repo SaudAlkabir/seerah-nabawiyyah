@@ -29,6 +29,18 @@
 <link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="app.css?v=7">
 <script>try{var q=/[?&]lang=(en|ar)/.exec(location.search);if(q)localStorage.setItem('lang',q[1]);if(localStorage.getItem('lang')==='en'){var r=document.documentElement;r.lang='en';r.dir='ltr'}}catch(e){}try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;var f=localStorage.getItem('fs');if(f)document.documentElement.style.setProperty('--fs',f+'px')}catch(e){}</script>
+<style id="opening-style">
+html.opening{background:#f3eee2;}
+html.opening[data-theme=dark]{background:#101a16;}
+html.opening.opening-home{background:#101a16;}
+html.opening body{background:transparent}
+html.opening .top{background:#101a16;box-shadow:none;border-bottom:1px solid #a98c585c}
+html.opening .bottom-nav,html.opening .foot{visibility:hidden}
+html.opening #app{min-height:calc(100svh - 72px)}
+html.opening .loading{color:inherit}
+html.opening.opening-home .loading{color:#d4c7aa}
+</style>
+<script>(function(){var e=document.documentElement;e.classList.add("opening");if(!location.hash||/^#\/?$/.test(location.hash))e.classList.add("opening-home");if(!e.dataset.theme&&window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches&&true)e.dataset.theme="dark";setTimeout(function(){e.classList.remove("opening","opening-home")},5000)})()</script>
 </head>
 <body>
 <header class="top">
@@ -63,6 +75,6 @@
 <script src="data.js?v=2"></script>
 <script src="map.js?v=2"></script>
 <script>(function(){function f(){var t=document.querySelector(".top");if(t)document.documentElement.style.setProperty("--hh",(t.offsetHeight-1)+"px")}addEventListener("load",f);addEventListener("resize",f);f()})()</script>
-<script src="app.js?v=9"></script>
+<script src="app.js?v=10"></script>
 </body>
 </html>

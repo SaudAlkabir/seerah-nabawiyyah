@@ -148,6 +148,7 @@ function route(){var h=location.hash.replace(/^#\/?/,'').split('/');goN=goP=null
    heading.before(label);
   }
  }
+ document.documentElement.classList.remove('opening','opening-home');
  if(keep){window.scrollTo(0,y0);retBar();return}
  var key=location.hash||'#/';if(stack.length>1&&stack[stack.length-2]===key){stack.pop();if(restoreY==null&&ys[key]!=null)restoreY=ys[key]}else stack.push(key);
  if(restoreY!=null){var y=restoreY;restoreY=null;setTimeout(function(){window.scrollTo(0,y)},30)}else if(h[0]!=='map'||!h[1])window.scrollTo(0,0);
