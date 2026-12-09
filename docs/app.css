@@ -122,3 +122,61 @@ body{padding-bottom:120px}
 .stbar .sb-home{background:var(--card);color:var(--ink);border:1px solid var(--line)}
 .stbar .sb-next{background:var(--pri);color:#fff}
 .lang-btn{background:rgba(255,255,255,.15);border:0;color:#fff;font-family:inherit;font-weight:700;font-size:.85rem;height:42px;padding:0 .8rem;border-radius:12px;cursor:pointer}
+
+/* Journey homepage: visual refresh only; reader and its routes stay intact. */
+.journey-home{--journey-bg:#101a16;--journey-ink:#f8f2e4;--journey-gold:#e0c38e;--journey-muted:#c4cabd;--journey-line:#3b4a41;background:var(--journey-bg);color:var(--journey-ink)}
+.top{padding-block:.52rem;box-shadow:none}
+.top .logo{width:1.8rem;height:1.8rem;display:inline-flex;flex:none;color:#e4ca96}
+.top .icon-btn{background:transparent;border:0;width:2.3rem;height:2.55rem;flex:none;padding:.58rem}
+.top .icon-btn:hover,.top .icon-btn:focus-visible{background:#ffffff20}
+.top .lang-btn{flex:none;min-height:2.55rem;border:0;background:transparent;border-radius:0;font-size:.76rem;color:#f1d7a5;padding-inline:.45rem}
+.top svg,.bottom-nav svg{width:100%;height:100%;display:block}
+.top .brand{font-size:.97rem;line-height:1.3}
+.top-actions{gap:.08rem}
+.drawer{top:calc(var(--hh,56px) + 6px);max-height:calc(100dvh - var(--hh,56px) - 22px);overflow:auto}
+.journey-home .top{background:#101a16;border-bottom:1px solid #d4b98835}
+.journey-home main{max-width:none;padding:0}
+.journey-hero.hero{border-radius:0;box-shadow:none;min-height:clamp(33rem,75svh,44rem);padding:clamp(2.9rem,9svh,5.4rem) 1.2rem 1.6rem;text-align:center;display:flex;flex-direction:column;align-items:center;color:var(--journey-ink);background:linear-gradient(180deg,#101a16 1%,#101a16eb 20%,#101a1696 45%,#101a1600 63%,#101a1644 77%,#101a16 100%),url('journey-landscape.svg') center 57%/cover no-repeat,#18251c}
+.journey-eyebrow{font-size:.73rem;font-weight:700;letter-spacing:.015em;color:var(--journey-gold);display:flex;align-items:center;gap:.85rem}
+.journey-eyebrow:before,.journey-eyebrow:after{content:"";width:1.25rem;height:1px;background:var(--journey-gold);opacity:.8}
+.journey-hero.hero h1,.journey-heading h2{font-family:"Amiri Quran",Tajawal,serif;font-weight:400}
+.journey-hero.hero h1{font-size:clamp(2.25rem,12vw,5rem);line-height:1.72;margin:.3rem 0 .15rem}
+.journey-hero.hero p{font-size:.99rem;line-height:1.65;margin:.15rem 0 .85rem;color:var(--journey-ink);opacity:1}
+.journey-hero .journey-start{border-radius:8px;padding:.65rem 1.25rem;gap:.75rem;background:var(--journey-gold);color:#19231b;min-height:44px}
+.journey-hero .journey-start:hover{background:#f1d7a8}
+.journey-hero.hero .journey-resume{font-size:.79rem;margin:.65rem 0 0;text-shadow:0 1px 4px #101a16}
+.journey-resume a,.journey-links a,.journey-heading a,.journey-chapters a{color:var(--journey-gold)}
+.journey-links{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.15rem .8rem;margin-top:auto;padding-top:4.8rem;font-size:.8rem}
+.journey-links a{padding:.38rem .15rem;color:var(--journey-ink);text-decoration:none;text-shadow:0 1px 5px #101a16}
+.journey-links a+a:before{display:inline-block;color:var(--journey-gold);content:"·";margin-inline-end:.9rem}
+.journey-chapters{max-width:880px;margin:auto;padding:1.55rem 1.35rem 2.4rem}
+.journey-heading{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:1px solid var(--journey-line);padding-bottom:.65rem;gap:.5rem}
+.journey-heading span{font-size:.73rem;color:var(--journey-gold)}
+.journey-heading h2{font-size:clamp(1.65rem,7.2vw,2.4rem);margin:0;line-height:1.6}
+.journey-heading a{align-self:center;font-size:.73rem;white-space:nowrap}
+.journey-chapters .era{margin-top:1.55rem}
+.journey-chapters .era h2{font-weight:700;font-size:1.05rem}
+.journey-chapters .era-num{background:transparent;color:var(--journey-gold);border:1px solid #9c8458;font-size:.8rem;width:1.65rem;height:1.65rem}
+.journey-chapters .sub,.journey-chapters .tnum,.journey-chapters .tdate{color:var(--journey-muted)}
+.journey-chapters .timeline:before,.journey-chapters .ticon{display:none}
+.journey-chapters .timeline li{margin:0}
+.journey-chapters .timeline a{border:0;border-block-end:1px solid var(--journey-line);border-radius:0;background:none;box-shadow:none;color:var(--journey-ink);padding:.57rem .2rem;justify-content:space-between}
+.journey-chapters .timeline a:after{content:"←";color:var(--journey-gold)}
+[dir=ltr] .journey-chapters .timeline a:after{content:"→"}
+.journey-chapters .timeline a:hover,.journey-chapters .timeline a:focus-visible{background:#ffffff0c}
+.journey-more{display:flex;flex-wrap:wrap;gap:.5rem 1rem;margin-top:1.5rem;border-top:1px solid var(--journey-line);padding-top:.8rem}
+.bottom-nav a span{width:1.05rem;height:1.05rem;margin-bottom:.14rem;display:block}
+.journey-home .bottom-nav{background:#14211b;border-color:var(--journey-line)}
+.journey-home .bottom-nav a,.journey-home .foot{color:var(--journey-muted)}
+.journey-home .bottom-nav a.on,.journey-home .foot a{color:var(--journey-gold)}
+:root[lang=en] .journey-hero.hero h1,:root[lang=en] .journey-heading h2{font-family:Georgia,serif}
+:root[lang=en] .journey-hero.hero h1{font-size:clamp(2rem,9vw,4.6rem);line-height:1.05;margin:.8rem 0}
+@media(max-width:365px){.top{padding-inline:.48rem}.top .icon-btn{width:1.96rem;padding:.46rem}.top .logo{width:1.45rem;height:1.45rem}.top .brand{font-size:.88rem}.top .lang-btn{padding-inline:.25rem}}
+@media(min-width:760px){.journey-hero.hero{background-position:center 60%}.journey-hero.hero h1{font-size:clamp(3rem,7vw,5rem)}.journey-chapters{padding-inline:2rem}}
+/* Leave the artwork cinematic while honoring the reader's selected light theme. */
+[data-theme=light] .journey-home{background:var(--bg);color:var(--ink)}
+[data-theme=light] .journey-chapters{--journey-ink:var(--ink);--journey-muted:var(--muted);--journey-gold:#76541f;--journey-line:var(--line)}
+[data-theme=light] .journey-home .bottom-nav{background:var(--card);border-color:var(--line)}
+[data-theme=light] .journey-home .bottom-nav a,[data-theme=light] .journey-home .foot{color:var(--muted)}
+[data-theme=light] .journey-home .bottom-nav a.on,[data-theme=light] .journey-home .foot a{color:var(--pri)}
+@media(max-width:365px){.top .brand{min-width:0}.top .brand span:last-child{overflow-wrap:anywhere}}
