@@ -148,7 +148,7 @@ var menuBtn=document.getElementById('menuBtn'),drawer=document.getElementById('d
 function closeMenu(){drawer.hidden=true;menuBtn.setAttribute('aria-expanded','false')}
 menuBtn.addEventListener('click',function(e){e.stopPropagation();drawer.hidden=!drawer.hidden;menuBtn.setAttribute('aria-expanded',String(!drawer.hidden))});
 document.addEventListener('click',function(e){if(!drawer.hidden&&!drawer.contains(e.target))closeMenu()});
-document.getElementById('themeBtn').addEventListener('click',function(){var r=document.documentElement,d=r.dataset.theme==='dark'?'light':'dark';r.dataset.theme=d;try{localStorage.setItem('theme',d)}catch(e){}});
+document.getElementById('themeBtn').addEventListener('click',function(){var r=document.documentElement,d=(r.dataset.theme==='dark'||(!r.dataset.theme&&document.body.classList.contains('journey-home')))?'light':'dark';r.dataset.theme=d;try{localStorage.setItem('theme',d)}catch(e){}});
 [].forEach.call(document.querySelectorAll('[data-fs]'),function(b){b.addEventListener('click',function(){var cur=parseFloat(getComputedStyle(document.documentElement).fontSize)||17;var n=Math.max(14,Math.min(24,cur+(+b.dataset.fs)));document.documentElement.style.setProperty('--fs',n+'px');try{localStorage.setItem('fs',n)}catch(e){}})});
 if(!localStorage.getItem('theme')&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.dataset.theme='dark';
 
