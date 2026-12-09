@@ -137,6 +137,17 @@ function retBar(){var b=document.getElementById('retBar');if(b)b.remove();var r=
 var restoreY=null,stack=[],ys={};
 function route(){var h=location.hash.replace(/^#\/?/,'').split('/');goN=goP=null;closeMenu();var keep=KEEP,y0=window.scrollY;KEEP=false;
  switch(h[0]){case'':home();break;case's':station(h[1]);break;case'story':story(h[1]);break;case'p':person(h[1]);break;case'people':people(h[1]);break;case'family':family();break;case'map':map(h[1]);break;case'search':search(decodeURIComponent(h[1]||''));break;case'about':about();break;default:notFound()}
+ document.body.dataset.journeyView=h[0]||'home';
+ if(h[0]){
+  var heading=app.querySelector(':scope > h1');
+  if(heading){
+   var lead=heading.firstChild;
+   if(lead&&lead.nodeType===3)lead.nodeValue=lead.nodeValue.replace(/^(?:📖|🗺️|👥|🏡|🔍|ℹ️)\s*/u,'');
+   var label=document.createElement('span');
+   label.className='inside-kicker';label.textContent=copyHome('السيرة النبوية','The Prophetic Biography');
+   heading.before(label);
+  }
+ }
  if(keep){window.scrollTo(0,y0);retBar();return}
  var key=location.hash||'#/';if(stack.length>1&&stack[stack.length-2]===key){stack.pop();if(restoreY==null&&ys[key]!=null)restoreY=ys[key]}else stack.push(key);
  if(restoreY!=null){var y=restoreY;restoreY=null;setTimeout(function(){window.scrollTo(0,y)},30)}else if(h[0]!=='map'||!h[1])window.scrollTo(0,0);
