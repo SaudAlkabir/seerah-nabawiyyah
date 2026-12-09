@@ -23,17 +23,22 @@ function hadithBox(id){var h=D.hadith[id];if(!h)return'';
 function quranBox(id){var q=D.quran[id];if(!q)return'';
  var t=q.text.replace(/﴿(\d+)﴾/g,function(m,n){return '﴿'+ari(n)+'﴾'});var r=id.split(':');
  return '<div class="quran"><div class="ayat">'+esc(t)+'</div><div class="ref">'+esc(q.surah)+(r[1]?(L==='en'&&/-/.test(r[1])?' — verses ':T(' — الآية '))+ar(r[1]):'')+'</div></div>'}
-function setNav(r){[].forEach.call(document.querySelectorAll('.bottom-nav a'),function(a){a.classList.toggle('on',a.dataset.r===r)})}
+function setNav(r){document.body.classList.toggle('journey-home',r==='home'&&(!location.hash||location.hash==='#/'||location.hash==='#'));[].forEach.call(document.querySelectorAll('.bottom-nav a'),function(a){a.classList.toggle('on',a.dataset.r===r)})}
 function title(t){document.title=t?t+T(' — السيرة النبوية'):T('السيرة النبوية — حكاية خطوة بخطوة')}
 function tl(list){return '<ol class="timeline">'+list.map(function(s){return '<li><a href="#/s/'+s.id+'"><span class="ticon">'+s.icon+T('</span><span><span class="tnum">المحطة ')+ar(s.i+1)+'</span><span class="ttitle">'+esc(s.title)+'</span><span class="tdate">'+esc(s.date)+'</span></span></a></li>'}).join('')+'</ol>'}
 
+function copyHome(arabic,english){return L==='en'?english:arabic}
 function home(){setNav('home');title();
  var last=null;try{last=localStorage.getItem('last')}catch(e){}
- var h=T('<section class="hero"><div class="moon">🌙</div><h1>السيرة النبوية</h1><p>حكاية النبي محمد ﷺ من مولده إلى وفاته، في ')+ar(ST.length)+T(' محطة مرتبة، لكل محطة قصة وشخصيات وأحاديث محققة.</p>')+
- '<a class="btn" href="#/s/'+ST[0].id+T('">▶ ابدأ القصة</a> ')+(last&&byS[last]?'<a class="btn ghost" href="#/s/'+last+T('">↩ أكمل من: ')+esc(byS[last].title)+'</a>':T('<a class="btn ghost" href="#/map">🗺️ الخريطة</a>'))+'</section>';
- h+=T('<div class="quick"><a href="#/story"><span>📖</span>المحطات<small>القصة كاملة بالترتيب</small></a><a href="#/map"><span>🗺️</span>الخريطة<small>اضغط على المكان</small></a><a href="#/people/ten"><span>🌟</span>العشرة المبشرون<small>سِيَرهم وفضائلهم</small></a><a href="#/family"><span>🏡</span>أسرة النبي ﷺ<small>زوجاته وأولاده وأحفاده</small></a></div>');
+ var resume=last&&byS[last];
+ var links=[['story','المحطات','Stations'],['map','الخريطة','Map'],['people','الصحابة','Companions']];
+ var h='<section class="hero journey-hero"><div class="journey-eyebrow">'+copyHome('رحلة عبر '+ar(ST.length)+' محطة','A journey through '+ar(ST.length)+' stations')+'</div><h1>'+copyHome('السيرة النبوية','The Prophetic Biography')+'</h1><p>'+copyHome('اقرأ سيرة النبي محمد ﷺ<br>من مولده إلى وفاته.','Read the story of Prophet Muhammad ﷺ,<br>from his birth to his passing.')+'</p><a class="btn journey-start" href="#/s/'+(resume?resume.id:ST[0].id)+'">'+(resume?copyHome('أكمل القراءة','Continue reading'):copyHome('ابدأ القصة','Start the story'))+' <span aria-hidden="true" class="journey-arrow">'+copyHome('←','→')+'</span></a>';
+ if(resume)h+='<p class="journey-resume">'+esc(resume.title)+' · <a href="#/s/'+ST[0].id+'">'+copyHome('ابدأ من جديد','Start from the beginning')+'</a></p>';
+ h+='<nav class="journey-links" aria-label="'+copyHome('استكشف السيرة','Explore the biography')+'">'+links.map(function(x){return '<a href="#/'+x[0]+'">'+copyHome(x[1],x[2])+'</a>'}).join('')+'</nav></section>';
+ h+='<div class="journey-chapters"><div class="journey-heading"><div><span>'+copyHome('تتبّع السيرة بالترتيب','Read in chronological order')+'</span><h2>'+copyHome('محطات الرحلة','Stations of the journey')+'</h2></div><a href="#/story">'+copyHome('كل المحطات ←','All stations →')+'</a></div>';
  D.eras.forEach(function(e){var l=ST.filter(function(s){return s.era===e.id});
   h+='<section class="era"><h2><span class="era-num">'+ar(e.n)+'</span>'+esc(e.title)+'</h2><p class="sub">'+esc(e.sub)+' · '+ar(l.length)+T(' محطات</p>')+tl(l.slice(0,3))+(l.length>3?'<p><a href="#/story/'+e.id+T('">عرض كل محطات هذه المرحلة (')+ar(l.length)+') ←</a></p>':'')+'</section>'});
+ h+='<nav class="journey-more" aria-label="'+copyHome('أقسام إضافية','More sections')+'"><a href="#/people/ten">'+copyHome('العشرة المبشرون','The Ten Given Glad Tidings')+'</a><a href="#/family">'+copyHome('أسرة النبي ﷺ','The Prophet’s family')+'</a></nav></div>';
  app.innerHTML=h}
 
 function story(eid){setNav('story');title(T('المحطات'));
