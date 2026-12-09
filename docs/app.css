@@ -173,3 +173,10 @@ body{padding-bottom:120px}
 :root[lang=en] .journey-hero.hero h1{font-size:clamp(2rem,9vw,4.6rem);line-height:1.05;margin:.8rem 0}
 @media(max-width:365px){.top{padding-inline:.48rem}.top .icon-btn{width:1.96rem;padding:.46rem}.top .logo{width:1.45rem;height:1.45rem}.top .brand{font-size:.88rem}.top .lang-btn{padding-inline:.25rem}}
 @media(min-width:760px){.journey-hero.hero{background-position:center 60%}.journey-hero.hero h1{font-size:clamp(3rem,7vw,5rem)}.journey-chapters{padding-inline:2rem}}
+/* Leave the artwork cinematic while honoring the reader's selected light theme. */
+[data-theme=light] .journey-home{background:var(--bg);color:var(--ink)}
+[data-theme=light] .journey-chapters{--journey-ink:var(--ink);--journey-muted:var(--muted);--journey-gold:#76541f;--journey-line:var(--line)}
+[data-theme=light] .journey-home .bottom-nav{background:var(--card);border-color:var(--line)}
+[data-theme=light] .journey-home .bottom-nav a,[data-theme=light] .journey-home .foot{color:var(--muted)}
+[data-theme=light] .journey-home .bottom-nav a.on,[data-theme=light] .journey-home .foot a{color:var(--pri)}
+@media(max-width:365px){.top .brand{min-width:0}.top .brand span:last-child{overflow-wrap:anywhere}}
